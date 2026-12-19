@@ -1,4 +1,3 @@
-<h1 align="center">Hi 👋, I'm Mark</h1>
-<h3 align="center">Data Steward at Wildberries & ex-NES University student</h3>
+# Mark Kozlov
 
-<text align="left">I love Python and data!</text>
+Data Steward at Wildberries. I studied at NES and build projects in Python.
